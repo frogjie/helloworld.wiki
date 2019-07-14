@@ -1,2 +1,2 @@
 * [baidu](http://www.baidu.com)
-* [null](null)
+* [null](nothing)
