@@ -1,2 +1,2 @@
-* [baidu](www.baidu.com)
+* [baidu](http://www.baidu.com)
 * [null](null)
